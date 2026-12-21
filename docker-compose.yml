@@ -1,0 +1,15 @@
+services:
+  kid-english-cinema:
+    build: .
+    container_name: kid-english-cinema
+    restart: unless-stopped
+    ports:
+      - "3210:3210"
+    environment:
+      - PORT=3210
+      - REQUIRE_FAMILY_PASSWORD=1
+      - FAMILY_ACCESS_PASSWORD=${FAMILY_ACCESS_PASSWORD:-123456}
+      - INITIAL_PARENT_PIN=${INITIAL_PARENT_PIN:-886699}
+      - CACHE_MAX_GB=${CACHE_MAX_GB:-20}
+    volumes:
+      - ./data:/app/data

@@ -1,0 +1,7 @@
+# 日后如购入已 ICP 备案域名（或免备案海外节点域名），可使用 Caddy 自动申请 HTTPS 证书：
+# 1. 将下方 your-domain.com 替换为你的域名并保存为 Caddyfile
+# 2. 启动 Caddy 即可自动将 https://your-domain.com 反向代理到本机 3210 端口
+#
+# your-domain.com {
+#     reverse_proxy 127.0.0.1:3210
+# }

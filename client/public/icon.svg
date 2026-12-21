@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#76C4FA"/>
+      <stop offset="100%" stop-color="#4A9BE8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#sky)"/>
+  <!-- Soft clouds -->
+  <circle cx="105" cy="110" r="42" fill="rgba(255,255,255,0.28)"/>
+  <circle cx="145" cy="116" r="34" fill="rgba(255,255,255,0.28)"/>
+  <circle cx="408" cy="128" r="32" fill="rgba(255,255,255,0.24)"/>
+  <!-- Perky Heeler Ears -->
+  <path d="M128 215 L146 86 Q152 68 170 78 L228 134 Z" fill="#2A4D7C" stroke="#1E3554" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M150 192 L160 112 L202 146 Z" fill="#F8C89B"/>
+  <path d="M384 215 L366 86 Q360 68 342 78 L284 134 Z" fill="#2A4D7C" stroke="#1E3554" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M362 192 L352 112 L310 146 Z" fill="#F8C89B"/>
+  <!-- Head Base -->
+  <rect x="122" y="138" width="268" height="278" rx="120" fill="#63B4EE" stroke="#1E3554" stroke-width="10"/>
+  <!-- Dark Blue Eye Patches -->
+  <ellipse cx="192" cy="240" rx="52" ry="62" fill="#2A4D7C"/>
+  <ellipse cx="320" cy="240" rx="52" ry="62" fill="#2A4D7C"/>
+  <!-- Eyebrows -->
+  <ellipse cx="192" cy="176" rx="26" ry="12" fill="#F7C58E"/>
+  <ellipse cx="320" cy="176" rx="26" ry="12" fill="#F7C58E"/>
+  <!-- Cream Muzzle -->
+  <ellipse cx="256" cy="316" rx="108" ry="82" fill="#FFF0D4"/>
+  <!-- Eyes -->
+  <ellipse cx="196" cy="240" rx="24" ry="30" fill="#FFFFFF"/>
+  <ellipse cx="316" cy="240" rx="24" ry="30" fill="#FFFFFF"/>
+  <circle cx="200" cy="244" r="13" fill="#1E3554"/>
+  <circle cx="312" cy="244" r="13" fill="#1E3554"/>
+  <circle cx="204" cy="236" r="5" fill="#FFFFFF"/>
+  <circle cx="316" cy="236" r="5" fill="#FFFFFF"/>
+  <!-- Nose -->
+  <ellipse cx="256" cy="290" rx="34" ry="24" fill="#1E3554"/>
+  <ellipse cx="246" cy="283" rx="10" ry="6" fill="#4A6D9A"/>
+  <!-- Happy Smile -->
+  <path d="M214 334 Q256 370 298 334" fill="none" stroke="#1E3554" stroke-width="10" stroke-linecap="round"/>
+  <!-- Golden Star Accent -->
+  <path d="M406 378 L417 402 L444 405 L424 423 L429 449 L406 436 L383 449 L388 423 L368 405 L395 402 Z" fill="#FFD147" stroke="#E09412" stroke-width="6" stroke-linejoin="round"/>
+</svg>
